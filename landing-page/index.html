@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMINA AI — See Further</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">LUMINA<span>AI</span></div>
+    <ul class="nav__links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+    </ul>
+    <a href="#pricing" class="btn btn--outline">Get Early Access</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#features" class="mobile-link">Features</a></li>
+      <li><a href="#how" class="mobile-link">How It Works</a></li>
+      <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+      <li><a href="#testimonials" class="mobile-link">Stories</a></li>
+      <li><a href="#pricing" class="btn btn--primary mobile-link">Get Early Access</a></li>
+    </ul>
+  </div>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="orb orb--3"></div>
+      <canvas class="hero__canvas" id="particleCanvas"></canvas>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="badge__dot"></span>
+        Now in Public Beta — 12,400+ users
+      </div>
+      <h1 class="hero__title reveal reveal--delay-1">
+        Your vision,<br/>
+        <em>amplified</em> by<br/>
+        intelligence.
+      </h1>
+      <p class="hero__sub reveal reveal--delay-2">
+        LUMINA AI is the creative OS for visionaries. Generate, iterate, and ship faster than you ever thought possible — with an AI that actually understands context.
+      </p>
+      <div class="hero__cta reveal reveal--delay-3">
+        <a href="#pricing" class="btn btn--primary btn--lg">Start Free Trial</a>
+        <a href="#how" class="btn btn--ghost btn--lg">
+          <span class="play-icon">▶</span> Watch Demo
+        </a>
+      </div>
+      <div class="hero__social-proof reveal reveal--delay-4">
+        <div class="avatars">
+          <img src="https://i.pravatar.cc/40?img=1" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=2" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=3" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=4" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=5" alt="User" />
+        </div>
+        <p>Loved by <strong>12,400+</strong> creators & teams worldwide</p>
+      </div>
+    </div>
+    <div class="hero__visual reveal reveal--delay-2">
+      <div class="dashboard-mock">
+        <div class="mock__bar">
+          <span class="mock__dot r"></span>
+          <span class="mock__dot y"></span>
+          <span class="mock__dot g"></span>
+          <span class="mock__title">lumina — workspace</span>
+        </div>
+        <div class="mock__body">
+          <div class="mock__sidebar">
+            <div class="mock__s-item active">⚡ New Project</div>
+            <div class="mock__s-item">🎨 Design</div>
+            <div class="mock__s-item">✍️ Copy</div>
+            <div class="mock__s-item">📊 Analytics</div>
+            <div class="mock__s-item">🔗 Integrations</div>
+          </div>
+          <div class="mock__main">
+            <div class="mock__prompt">
+              <div class="mock__prompt-text">
+                <span class="typewriter">Create a bold landing page for a SaaS product with dark theme...</span>
+              </div>
+              <div class="mock__prompt-send">→</div>
+            </div>
+            <div class="mock__output">
+              <div class="mock__output-line w80"></div>
+              <div class="mock__output-line w60"></div>
+              <div class="mock__output-line w90"></div>
+              <div class="mock__output-line w40"></div>
+              <div class="mock__output-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+            <div class="mock__stats">
+              <div class="mock__stat">
+                <span class="stat-num">0.8s</span>
+                <span class="stat-label">Response</span>
+              </div>
+              <div class="mock__stat">
+                <span class="stat-num">98%</span>
+                <span class="stat-label">Accuracy</span>
+              </div>
+              <div class="mock__stat">
+                <span class="stat-num">∞</span>
+                <span class="stat-label">Context</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── LOGOS ─── -->
+  <section class="logos">
+    <p class="logos__label">Trusted by teams at</p>
+    <div class="logos__track">
+      <div class="logos__inner">
+        <span>Notion</span><span>Figma</span><span>Stripe</span><span>Vercel</span>
+        <span>Linear</span><span>Loom</span><span>Framer</span><span>Webflow</span>
+        <span>Notion</span><span>Figma</span><span>Stripe</span><span>Vercel</span>
+        <span>Linear</span><span>Loom</span><span>Framer</span><span>Webflow</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FEATURES ─── -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow scroll-reveal">What makes us different</p>
+        <h2 class="section-title scroll-reveal">Built for speed.<br/>Designed for depth.</h2>
+      </div>
+      <div class="features__grid">
+
+        <div class="feature-card feature-card--large scroll-reveal">
+          <div class="feature-card__icon">🧠</div>
+          <h3>Context-Aware Intelligence</h3>
+          <p>LUMINA doesn't just respond — it understands your workflow, your brand voice, and your long-term goals. Every output feels like it was made by someone who truly knows your product.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal">
+          <div class="feature-card__icon">⚡</div>
+          <h3>Sub-second Generation</h3>
+          <p>Results in under 800ms. No more waiting around for creative blocks to clear.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal">
+          <div class="feature-card__icon">🎨</div>
+          <h3>Multimodal Canvas</h3>
+          <p>Text, images, code, and data — all in one unified workspace designed for flow.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card scroll-reveal">
+          <div class="feature-card__icon">🔗</div>
+          <h3>100+ Integrations</h3>
+          <p>Connect to Figma, Notion, GitHub, Slack and every tool in your stack instantly.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card feature-card--wide scroll-reveal">
+          <div class="feature-card__icon">🔒</div>
+          <h3>Enterprise-Grade Privacy</h3>
+          <p>SOC 2 Type II certified. Your data never trains our models. Zero-knowledge architecture means your IP stays yours — always.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── HOW IT WORKS ─── -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow scroll-reveal">The process</p>
+        <h2 class="section-title scroll-reveal">Three steps to<br/>extraordinary output.</h2>
+      </div>
+      <div class="steps">
+        <div class="step scroll-reveal">
+          <div class="step__number">01</div>
+          <div class="step__content">
+            <h3>Connect Your Context</h3>
+            <p>Import your brand guidelines, past projects, and team knowledge. LUMINA builds a dynamic model of everything that makes you, you.</p>
+          </div>
+          <div class="step__line"></div>
+        </div>
+        <div class="step scroll-reveal">
+          <div class="step__number">02</div>
+          <div class="step__content">
+            <h3>Prompt with Intention</h3>
+            <p>Use natural language to describe what you need. LUMINA interprets nuance, intent, and context to deliver results that feel handcrafted.</p>
+          </div>
+          <div class="step__line"></div>
+        </div>
+        <div class="step scroll-reveal">
+          <div class="step__number">03</div>
+          <div class="step__content">
+            <h3>Iterate & Ship</h3>
+            <p>Refine with follow-up prompts, export in any format, and deploy directly from the workspace. From idea to live in minutes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── STATS ─── -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-block scroll-reveal">
+          <span class="stat-block__num" data-target="12400">0</span>
+          <span class="stat-block__plus">+</span>
+          <p>Active Creators</p>
+        </div>
+        <div class="stat-block scroll-reveal">
+          <span class="stat-block__num" data-target="98">0</span>
+          <span class="stat-block__plus">%</span>
+          <p>Satisfaction Rate</p>
+        </div>
+        <div class="stat-block scroll-reveal">
+          <span class="stat-block__num" data-target="4200000">0</span>
+          <span class="stat-block__plus">+</span>
+          <p>Outputs Generated</p>
+        </div>
+        <div class="stat-block scroll-reveal">
+          <span class="stat-block__num" data-target="800">0</span>
+          <span class="stat-block__plus">ms</span>
+          <p>Avg. Response Time</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow scroll-reveal">Real stories</p>
+        <h2 class="section-title scroll-reveal">What our users say.</h2>
+      </div>
+      <div class="testimonials__grid">
+
+        <div class="testi-card scroll-reveal">
+          <div class="testi-card__stars">★★★★★</div>
+          <p>"LUMINA completely changed how our team operates. We ship landing pages in an afternoon now. The context awareness is genuinely spooky-good."</p>
+          <div class="testi-card__author">
+            <img src="https://i.pravatar.cc/48?img=10" alt="Sara K." />
+            <div>
+              <strong>Sara Kim</strong>
+              <span>Head of Design, Versante</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-card--featured scroll-reveal">
+          <div class="testi-card__stars">★★★★★</div>
+          <p>"I was skeptical — I've tried every AI tool out there. LUMINA is the only one that actually understands what I'm trying to build, not just what I typed."</p>
+          <div class="testi-card__author">
+            <img src="https://i.pravatar.cc/48?img=20" alt="Marcus D." />
+            <div>
+              <strong>Marcus Devereux</strong>
+              <span>Indie Maker & Founder, Stackr</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card scroll-reveal">
+          <div class="testi-card__stars">★★★★★</div>
+          <p>"The integrations alone are worth it. Everything lives in one place and LUMINA connects the dots between all our tools automatically. Incredible."</p>
+          <div class="testi-card__author">
+            <img src="https://i.pravatar.cc/48?img=30" alt="Priya N." />
+            <div>
+              <strong>Priya Nair</strong>
+              <span>CTO, Orbit Labs</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PRICING ─── -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow scroll-reveal">Simple pricing</p>
+        <h2 class="section-title scroll-reveal">Invest in your<br/>creative velocity.</h2>
+      </div>
+      <div class="pricing__grid">
+
+        <div class="pricing-card scroll-reveal">
+          <div class="pricing-card__tier">Starter</div>
+          <div class="pricing-card__price"><sup>$</sup>0<sub>/mo</sub></div>
+          <p class="pricing-card__desc">Perfect for solo creators exploring the future of creative work.</p>
+          <ul class="pricing-card__features">
+            <li>✓ 100 generations / month</li>
+            <li>✓ Text & code outputs</li>
+            <li>✓ 5 integrations</li>
+            <li>✓ Community support</li>
+          </ul>
+          <a href="#" class="btn btn--outline btn--full">Start Free</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured scroll-reveal">
+          <div class="pricing-card__badge">Most Popular</div>
+          <div class="pricing-card__tier">Pro</div>
+          <div class="pricing-card__price"><sup>$</sup>29<sub>/mo</sub></div>
+          <p class="pricing-card__desc">For serious creators who need unlimited power and speed.</p>
+          <ul class="pricing-card__features">
+            <li>✓ Unlimited generations</li>
+            <li>✓ All output types</li>
+            <li>✓ 100+ integrations</li>
+            <li>✓ Context memory (10M tokens)</li>
+            <li>✓ Priority support</li>
+          </ul>
+          <a href="#" class="btn btn--primary btn--full">Get Pro</a>
+        </div>
+
+        <div class="pricing-card scroll-reveal">
+          <div class="pricing-card__tier">Team</div>
+          <div class="pricing-card__price"><sup>$</sup>79<sub>/mo</sub></div>
+          <p class="pricing-card__desc">For high-performing teams that ship fast and think bigger.</p>
+          <ul class="pricing-card__features">
+            <li>✓ Everything in Pro</li>
+            <li>✓ Up to 20 seats</li>
+            <li>✓ Shared knowledge base</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ Dedicated account manager</li>
+          </ul>
+          <a href="#" class="btn btn--outline btn--full">Start Team Trial</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ─── -->
+  <section class="cta-section">
+    <div class="cta-section__bg">
+      <div class="orb orb--cta1"></div>
+      <div class="orb orb--cta2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-section__content scroll-reveal">
+        <h2>The future of creative<br/>work starts today.</h2>
+        <p>Join 12,400+ creators who already work at the speed of thought.</p>
+        <div class="cta-section__actions">
+          <a href="#" class="btn btn--primary btn--lg">Start Free — No Card Needed</a>
+          <p class="cta-section__sub">14-day Pro trial included with every free account.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">LUMINA<span>AI</span></div>
+          <p>The creative OS for visionaries.</p>
+          <div class="footer__social">
+            <a href="#">𝕏</a>
+            <a href="#">in</a>
+            <a href="#">gh</a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4>Product</h4>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Changelog</a>
+            <a href="#">Roadmap</a>
+          </div>
+          <div class="footer__col">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+          </div>
+          <div class="footer__col">
+            <h4>Legal</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Security</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 LUMINA AI, Inc. All rights reserved.</p>
+        <p>Made with ❤️ for creators everywhere</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
